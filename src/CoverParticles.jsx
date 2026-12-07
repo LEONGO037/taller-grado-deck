@@ -72,7 +72,7 @@ export default function CoverParticles() {
       if (!el) return;
       el.setAttribute('cx', (325 + x * 226 * perspective * ripple).toFixed(2));
       el.setAttribute('cy', (274 + p.y * 218 * perspective * ripple).toFixed(2));
-      el.setAttribute('opacity', (.13 + (z + 1) * .25).toFixed(2));
+      el.setAttribute('opacity', (.42 + (z + 1) * .25).toFixed(2));
     });
     core.forEach((p, i) => {
       const scatter = Math.sin(blend * Math.PI);
@@ -99,10 +99,10 @@ export default function CoverParticles() {
   });
 
   return <svg ref={root} className="hero-art particle-sphere" viewBox="0 0 650 570" role="img" aria-label="Esfera de partículas: una conversación se transforma en requerimientos e historias de usuario">
-    <defs><radialGradient id="cover-particle-glow"><stop stopColor="#d2e2fc" stopOpacity=".65"/><stop offset="1" stopColor="#edf2f8" stopOpacity="0"/></radialGradient></defs>
+    <defs><radialGradient id="cover-particle-glow"><stop stopColor="#f3f7ff" stopOpacity="1"/><stop offset=".86" stopColor="#edf4ff" stopOpacity=".95"/><stop offset="1" stopColor="#edf2f8" stopOpacity="0"/></radialGradient></defs>
     <circle cx="325" cy="274" r="270" fill="url(#cover-particle-glow)"/>
     <g aria-hidden="true">
-      {shell.map((p, i) => <circle key={`shell-${i}`} ref={el => { dots.current[i] = el; }} cx={325 + p.x * 226} cy={274 + p.y * 218} r={i % 7 === 0 ? 1.8 : 1.25} fill={i % 13 === 0 ? '#d97706' : '#2563eb'} opacity={.13 + (p.z + 1) * .25}/>)}
+      {shell.map((p, i) => <circle key={`shell-${i}`} ref={el => { dots.current[i] = el; }} cx={325 + p.x * 226} cy={274 + p.y * 218} r={i % 7 === 0 ? 2.1 : 1.65} fill={i % 13 === 0 ? '#c77800' : '#1e3a8a'} opacity={.42 + (p.z + 1) * .25}/>)}
       {core.map((p, i) => <circle key={`core-${i}`} ref={el => { dots.current[SHELL_COUNT + i] = el; }} cx={325 + p.from[0]} cy={274 + p.from[1]} r="1.8" fill={i % 4 === 1 ? '#d97706' : '#1e3a8a'}/>)}
       <g ref={labels} opacity="0" fill="#1e3a8a" fontSize="12" fontWeight="700" letterSpacing="1.5">
         {['RF', 'RNF', 'HU'].map((label, i) => <g key={label}><path d={`M430 ${196 + i * 78}h22`} stroke="#93b4e8"/><text x="462" y={200 + i * 78}>{label}</text></g>)}
