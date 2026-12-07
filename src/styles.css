@@ -92,6 +92,18 @@
 .card-node-accent{fill:#f59e0b;stroke:#d97706}
 .card-halo{fill:#dbeafe;stroke:#93c5fd;stroke-width:1.5}
 .card-visual-label{fill:var(--card-ink);font-size:11px;font-weight:800;letter-spacing:.5px}
+.tech-orbit{transform-origin:120px 60px;animation:tech-orbit 22s linear infinite}
+.tech-core{animation:tech-float 4.5s ease-in-out infinite}
+.tech-satellite{animation:tech-float 5.5s ease-in-out infinite reverse}
+.tech-stream{animation:tech-data 3s linear infinite}
+.tech-text .tech-glyph{animation:tech-signal 1.8s ease-in-out infinite}
+.card-spotlight-art .tech-art{max-width:390px}
+@keyframes tech-orbit{to{transform:rotate(360deg)}}
+@keyframes tech-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes tech-data{to{stroke-dashoffset:-56}}
+@keyframes tech-signal{50%{stroke-opacity:.5;stroke-width:4}}
+.motion-off .tech-art *{animation:none!important}
+@media(prefers-reduced-motion:reduce){.tech-art *{animation:none!important}}
 .card-check{fill:none;stroke:#16a34a;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
 .card-boundary{fill:#fff8e8;stroke:#d97706;stroke-width:2;stroke-dasharray:5 5}
 .card-ring{fill:none;stroke:var(--card-line);stroke-width:3}
@@ -170,7 +182,7 @@ button.feature{display:block;text-align:left;flex:1;min-width:0;color:#17263b}
 .card-spotlight-head .eyebrow{margin:7px 0 0;font-size:12px;color:#1e3a8a}
 .card-spotlight-head button{padding:7px;border:0;background:#e1ebf9;color:#1e3a8a}
 .card-spotlight-content{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);align-items:center;gap:30px;padding:26px 0}
-.card-spotlight-art{min-height:255px;display:grid;place-items:center;padding:24px;border:1px solid #bbd1f0;border-radius:18px;background:radial-gradient(circle at 35% 40%,#d4e5ff 0,#e8f1ff 45%,#f1f6fe 100%)}
+.card-spotlight-art{min-height:255px;display:grid;place-items:center;padding:24px;border:0;border-radius:48% 52% 40% 60% / 55% 38% 62% 45%;background:radial-gradient(ellipse at 45% 50%,#b8dcfb 0,#dcecff80 48%,transparent 72%)}
 .card-spotlight-art .card-visual{width:100%;max-width:350px;filter:drop-shadow(0 12px 13px #1e3a8a2e)}
 .card-spotlight-copy h2{font-size:clamp(27px,3vw,38px);line-height:1.13;letter-spacing:-1px;margin-bottom:18px;color:#1e3a8a}
 .card-spotlight-copy p{font-size:18px;line-height:1.55;color:#17263b}
