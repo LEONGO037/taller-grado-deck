@@ -21,19 +21,27 @@
 @media(max-width:760px){.slide-0 .author{font-size:12px}.slide-0 .author strong{font-size:14px}}
 
 /* Secondary copy must remain readable on a projector and on the pale UI cards. */
-.brand small,.section-intro p,.section-position,.dialog-header label{color:#475569}
-.mode-switch button,.side-label,.keyboard-hint,.chapter small,.context-index,.footnote,.pipeline-number,.figure-top,.diagram-tools,.diagram-caption,.mock-browser-bar,.demo-label,.source-ref,.source-meta,.source-inspector p,.mock-main th,.mock-main td p,.mock-notice,.mapping,.fine-print,.empty-log,.closing-statement>span,.index-grid button>span,.index-grid small,.continuous-label{color:#475569}
-.chapter p,.context-narrative p,.problem-block p,.objective-block p,.principle-strip,.metric-card p,.requirements-detail li,.mock-main td,.mock-panel label:not(.story-choice),.story-choice,.feature p,.closing-statement p{color:#40516a}
-.metric-card>div,.metric-card>strong,.chapter-number{color:#3d6298}
-.pipeline-node{color:#3d6298}
-.badge{color:#40516a}
-.mock-code,.inline-editor label,.mock-panel select,.mock-input,.mapping strong{color:#334f79}
+.brand small,.section-intro p,.section-position,.dialog-header label{color:#243247}
+.mode-switch button,.side-label,.keyboard-hint,.chapter small,.context-index,.footnote,.pipeline-number,.figure-top,.diagram-tools,.diagram-caption,.mock-browser-bar,.demo-label,.source-ref,.source-meta,.source-inspector p,.mock-main th,.mock-main td p,.mock-notice,.mapping,.fine-print,.empty-log,.closing-statement>span,.index-grid button>span,.index-grid small,.continuous-label{color:#243247}
+.chapter p,.context-narrative p,.problem-block p,.objective-block p,.principle-strip,.metric-card p,.requirements-detail li,.mock-main td,.mock-panel label:not(.story-choice),.story-choice,.feature p,.closing-statement p{color:#243247}
+.metric-card>div,.metric-card>strong,.chapter-number{color:#1e3a8a}
+.pipeline-node{color:#1e3a8a}
+.badge{color:#243247}
+.mock-code,.inline-editor label,.mock-panel select,.mock-input,.mapping strong{color:#1e3a5f}
 .source-inspector blockquote,.inline-source{color:#654b2b}
 .mock-sidebar .mock-brand-sub,.mock-sidebar>small{color:#b8c9e1}
-.slide svg text[fill="#64748b"],.slide svg text[fill="#6580a6"]{fill:#475569}
+.slide svg text[fill="#64748b"],.slide svg text[fill="#6580a6"]{fill:#243247}
 @media(max-width:760px){.side-label,.keyboard-hint,.figure-top,.mock-browser-bar,.demo-label,.fine-print,.continuous-label{font-size:10px}}
 
 /* Fixed shader lives behind every presentation and recorrido section. */
 .app{position:relative;isolation:isolate;background:transparent}
 .shader-background{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 65% 48%,#dbeafe 0%,#edf2f8 66%)}
 @media(prefers-reduced-motion:reduce){.shader-background{background:#edf2f8}}
+
+/* Sequence controls stay in the modal header while the diagram scrolls. */
+.dialog-sequence-actions{display:flex;align-items:center;gap:8px;margin-left:auto}
+.dialog-sequence-actions span{font-size:12px;font-weight:700;color:#243247;white-space:nowrap}
+.dialog-header .dialog-sequence-actions button{padding:8px 11px;border:1px solid #a9bfdc;background:#e7eef9;color:#1e3a8a;white-space:nowrap}
+.dialog-header .dialog-sequence-actions button:hover{background:#d9e8fc}
+.dialog-header .dialog-sequence-actions button:disabled{opacity:.55}
+@media(max-width:760px){.figure-dialog .dialog-header{flex-wrap:wrap;gap:8px;padding:12px}.figure-dialog .dialog-header>strong{width:calc(100% - 40px)}.dialog-sequence-actions{order:4;width:100%;justify-content:space-between}.dialog-sequence-actions span{font-size:10px}.dialog-header .dialog-sequence-actions button{font-size:10px;padding:7px}}
