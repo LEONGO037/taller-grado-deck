@@ -14,7 +14,7 @@ void main(){
   float x=uv.x*aspect;
   float t=u_time;
   vec3 base=vec3(0.929,0.949,0.973);
-  float haze=exp(-pow((uv.y-0.43)*2.7,2.0))*0.12;
+  float haze=exp(-pow((uv.y-0.43)*2.7,2.0))*0.20;
   base=mix(base,vec3(0.75,0.84,0.98),haze);
   float blue=0.0;
   float navy=0.0;
@@ -30,14 +30,14 @@ void main(){
     float line=1.0-smoothstep(0.0,0.0026,dist);
     float glow=exp(-dist*dist*3900.0)*0.22;
     float envelope=smoothstep(0.02,0.22,uv.x)*(1.0-smoothstep(0.90,1.02,uv.x));
-    float energy=(line*0.15+glow*0.05)*envelope;
+    float energy=(line*0.46+glow*0.13)*envelope;
     if(mod(id,9.0)<1.0) amber+=energy*0.36;
-    else if(mod(id,3.0)<1.0) navy+=energy*0.52;
-    else blue+=energy*0.68;
+    else if(mod(id,3.0)<1.0) navy+=energy*0.72;
+    else blue+=energy*1.05;
   }
   vec3 color=base;
-  color=mix(color,vec3(0.145,0.388,0.922),min(blue,0.29));
-  color=mix(color,vec3(0.118,0.227,0.541),min(navy,0.19));
+  color=mix(color,vec3(0.145,0.388,0.922),min(blue,0.65));
+  color=mix(color,vec3(0.118,0.227,0.541),min(navy,0.42));
   color=mix(color,vec3(0.961,0.620,0.043),min(amber,0.045));
   gl_FragColor=vec4(color,1.0);
 }`;
