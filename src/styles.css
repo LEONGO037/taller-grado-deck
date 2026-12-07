@@ -17,7 +17,10 @@
 .slide-0 .author{color:#334155;font-size:13px;font-weight:500;gap:8px}
 .slide-0 .author strong{color:#1e3a8a}
 .slide-0 .hero-tags span{color:#334155;border-color:#aebfd6}
-.slide-0 .art-caption,.slide-0 .hero-visual-note{color:#475569}
+.slide-0 .art-caption,.slide-0 .hero-visual-note{color:#1e293b}
+.slide-0 .art-caption{font-size:12px;font-weight:800;letter-spacing:1.2px}
+.slide-0 .hero-visual-note{font-size:13px;font-weight:600}
+.slide-0 .particle-legend{fill:#1e293b}
 @media(max-width:760px){.slide-0 .author{font-size:12px}.slide-0 .author strong{font-size:14px}}
 
 /* Secondary copy must remain readable on a projector and on the pale UI cards. */
