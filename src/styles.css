@@ -188,3 +188,19 @@ button.feature{display:block;text-align:left;flex:1;min-width:0;color:#17263b}
 .scope-step-actions button:hover{background:#2b4da5;color:#fff}
 @media(min-width:761px) and (max-height:850px){.presentation .slide-5 .scope-main{padding:20px 18px}.presentation .slide-5 .scope-flow{margin:10px 0 4px}.presentation .slide-5 .scope-item .card-visual{height:55px}.presentation .slide-5 .scope-step-actions{margin-top:4px}.presentation .slide-5 .scope-boundary ul{gap:12px}}
 @media(max-width:760px){.scope-step-actions{flex-wrap:wrap;font-size:11px}.scope-step-actions button{margin-left:auto}.scope-main{padding:19px 14px}.scope-flow{margin:14px 0 8px}}
+/* Institutional blue header and a small personal cat mark. */
+.topbar{background:linear-gradient(105deg,#172e71 0%,#1e3a8a 55%,#2759b4 100%);border-bottom-color:#10275e;box-shadow:0 5px 20px #10275e21}
+.topbar .brand strong,.topbar .brand small,.topbar .index-button,.topbar .icon-button{color:#f8fbff}
+.topbar .brand strong span{color:#fbbf24}
+.topbar .brand-divider{background:#a7bce7}
+.topbar .brand-mark{background:#ffffff1c;border:1px solid #ffffff70;color:#fff}
+.topbar .mode-switch{background:#ffffff24;border:1px solid #ffffff35}
+.topbar .mode-switch button{color:#f2f6ff;font-weight:700}
+.topbar .mode-switch button[aria-pressed=true]{background:#f8fbff;color:#1e3a8a}
+.topbar .index-button:hover,.topbar .icon-button:hover,.topbar .mode-switch button:not([aria-pressed=true]):hover{background:#ffffff29;color:#fff;border-color:#ffffff56}
+.cat-mascot{display:block;overflow:visible;filter:drop-shadow(0 5px 8px #10265d55)}
+.header-cat{position:absolute;left:50%;top:3px;transform:translateX(-50%);width:82px;height:70px;pointer-events:none}
+.cover-cat{display:none;position:absolute;right:1%;bottom:7%;width:95px;height:80px;pointer-events:none}
+@media(max-width:1100px){.header-cat{display:none}.cover-cat{display:block}}
+@media(max-width:760px){.topbar .brand strong{font-size:16px}.topbar .mode-switch button{font-size:9px}.cover-cat{width:80px;height:68px;right:0;bottom:2%}}
+@media(max-width:760px){.cover-cat{top:44px;bottom:auto;width:70px;height:59px}}
