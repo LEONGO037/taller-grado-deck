@@ -149,3 +149,35 @@ button.metric-card{display:block}
   .feature .card-visual{grid-column:1;grid-row:1/span 2;width:80px;height:68px;margin:0}
   .feature h3,.feature p{grid-column:2}
 }
+/* Expandable cards use the same Motion timing as the presentation transitions. */
+.chapter,.metric-card,.pipeline-node,.feature,.scope-item,.scope-boundary,.problem-block,.objective-block{transform-origin:center;will-change:transform}
+.chapter:focus-visible,.metric-card:focus-visible,.pipeline-node:focus-visible,.feature:focus-visible,.scope-item:focus-visible,.scope-boundary:focus-visible,.problem-block:focus-visible,.objective-block:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
+button.scope-item{padding:0;border:0;background:transparent;display:flex;flex-direction:column;justify-content:flex-start;gap:12px;min-width:0}
+button.scope-item:hover{background:transparent}
+.scope-item .flow-arrow{pointer-events:none}
+.scope-boundary,.problem-block,.objective-block{cursor:pointer}
+.flow-step-actions{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px 18px;border:1px solid #b7c9e5;background:#e2ecfa;border-radius:12px;color:#1e3a8a;font-size:14px;font-weight:700}
+.flow-step-actions button{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;background:#1e3a8a;color:#f5f8ff;border-color:#1e3a8a}
+.flow-step-actions button:hover{background:#2b4da5;color:#fff}
+.roadmap-part{display:flex;align-items:center;gap:12px;flex:1;min-width:0}
+.roadmap-part:last-child{flex:.9}
+.roadmap-part>.flow-arrow{width:32px}
+button.feature{display:block;text-align:left;flex:1;min-width:0;color:#17263b}
+.feature.roadmap-selected{border-color:#93b5e8;box-shadow:0 6px 20px #1e3a8a16}
+.card-overlay{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:22px;background:#102340b3;backdrop-filter:blur(8px)}
+.card-spotlight{width:min(880px,96vw);max-height:92svh;overflow:auto;border:1px solid #9ebce8;border-radius:24px;background:#f4f8ff;box-shadow:0 28px 80px #0e234b70;padding:25px 30px 28px;color:#17263b}
+.card-spotlight-head{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;border-bottom:1px solid #cbdaf0;padding-bottom:12px}
+.card-spotlight-head .eyebrow{margin:7px 0 0;font-size:12px;color:#1e3a8a}
+.card-spotlight-head button{padding:7px;border:0;background:#e1ebf9;color:#1e3a8a}
+.card-spotlight-content{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);align-items:center;gap:30px;padding:26px 0}
+.card-spotlight-art{min-height:255px;display:grid;place-items:center;padding:24px;border:1px solid #bbd1f0;border-radius:18px;background:radial-gradient(circle at 35% 40%,#d4e5ff 0,#e8f1ff 45%,#f1f6fe 100%)}
+.card-spotlight-art .card-visual{width:100%;max-width:350px;filter:drop-shadow(0 12px 13px #1e3a8a2e)}
+.card-spotlight-copy h2{font-size:clamp(27px,3vw,38px);line-height:1.13;letter-spacing:-1px;margin-bottom:18px;color:#1e3a8a}
+.card-spotlight-copy p{font-size:18px;line-height:1.55;color:#17263b}
+.card-spotlight-copy ul{padding-left:21px;margin:16px 0 0;display:grid;gap:9px;color:#243b5b;font-size:16px;line-height:1.45}
+.card-spotlight-actions{display:flex;justify-content:flex-end;gap:10px;border-top:1px solid #cbdaf0;padding-top:17px}
+.card-spotlight-actions:empty{display:none}
+.card-spotlight-actions .primary-button{display:inline-flex;align-items:center;gap:9px;font-size:15px}
+@media(max-width:760px){.flow-step-actions{font-size:12px;padding:10px 12px}.flow-step-actions button{font-size:12px}.closing-roadmap,.roadmap-part{flex-direction:column;gap:8px}.roadmap-part{width:100%}.roadmap-part>.flow-arrow{transform:rotate(90deg);width:24px}button.feature{display:grid;grid-template-columns:80px minmax(0,1fr);width:100%}.card-spotlight{padding:18px;max-height:90svh}.card-spotlight-content{grid-template-columns:1fr;gap:16px;padding:16px 0}.card-spotlight-art{min-height:170px}.card-spotlight-art .card-visual{max-width:270px}.card-spotlight-copy p{font-size:15px}.card-spotlight-copy ul{font-size:14px}.card-spotlight-copy h2{font-size:26px}}
+@media(prefers-reduced-motion:reduce){.card-spotlight,.card-overlay{transition:none!important;animation:none!important}}
+@media(min-width:761px) and (max-height:850px){.presentation .slide-15{gap:12px}.presentation .slide-15 .closing-roadmap{margin:0}.presentation .slide-15 .feature{min-height:185px;padding:18px}.presentation .slide-15 .feature .card-visual{height:59px;margin-bottom:8px}.presentation .slide-15 .feature h3{margin-bottom:7px}.presentation .slide-15 .flow-step-actions{padding:9px 15px}.presentation .slide-15 .closing-statement{padding-top:10px}.presentation .slide-15 .closing-statement p{font-size:21px}.presentation .slide-15 .closing-statement>span{margin-top:6px}}
