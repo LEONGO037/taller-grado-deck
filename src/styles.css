@@ -48,3 +48,23 @@
 .dialog-header .dialog-sequence-actions button:hover{background:#d9e8fc}
 .dialog-header .dialog-sequence-actions button:disabled{opacity:.55}
 @media(max-width:760px){.figure-dialog .dialog-header{flex-wrap:wrap;gap:8px;padding:12px}.figure-dialog .dialog-header>strong{width:calc(100% - 40px)}.dialog-sequence-actions{order:4;width:100%;justify-content:space-between}.dialog-sequence-actions span{font-size:10px}.dialog-header .dialog-sequence-actions button{font-size:10px;padding:7px}}
+
+/* Presentation-room typography: stronger ink and a readable floor for labels. */
+.app{color:#0f172a}
+.brand small,.mode-switch button,.section-position,.keyboard-hint,.side-label,.chapter small,.context-index,.footnote,.pipeline-number,.figure-top,.diagram-tools,.diagram-caption,.mock-browser-bar,.demo-label,.source-ref,.source-meta,.source-inspector p,.mock-main th,.mock-main td p,.mock-notice,.mapping,.fine-print,.empty-log,.closing-statement>span,.index-grid button>span,.index-grid small,.continuous-label,.dialog-header label{color:#17263b}
+.section-intro p,.hero-summary,.chapter p,.context-narrative p,.problem-block p,.objective-block p,.principle-strip,.metric-card p,.requirements-detail li,.flow-detail p,.mock-main td,.mock-panel label:not(.story-choice),.story-choice,.feature p,.closing-statement p{color:#17263b}
+.hero-tags span,.badge,.mock-code,.inline-editor label,.mock-panel select,.mock-input,.mapping strong{color:#1e3a5f}
+.slide-0 .art-caption,.slide-0 .hero-visual-note,.slide-0 .author{color:#0f172a}
+.slide-0 .art-caption{font-size:15px;font-weight:800;letter-spacing:.9px}
+.slide-0 .hero-visual-note{font-size:14px;font-weight:700}
+.slide-0 .author{font-size:14px}
+.slide-0 .hero-tags span{font-size:13px}
+.slide-0 .particle-legend{fill:#0f172a;font-size:15px;font-weight:700}
+.brand small,.keyboard-hint,.side-label,.chapter small,.context-index,.pipeline-number,.figure-top,.diagram-tools,.mock-browser-bar,.demo-label,.source-ref,.source-meta,.mock-main th,.mock-main td p,.mock-notice,.mock-panel label:not(.story-choice),.fine-print,.index-grid small,.continuous-label{font-size:12px}
+.eyebrow,.badge,.mock-code,.source-inspector p,.inline-editor label,.mapping,.empty-log,.text-button,.index-grid button>span{font-size:13px}
+.footnote,.diagram-caption,.dialog-header label,.story-choice,.mock-panel select,.mock-input,.section-position{font-size:14px}
+.section-intro p,.hero-summary{font-size:19px}
+.chapter p,.context-narrative p,.problem-block p,.objective-block p,.metric-card p,.requirements-detail li,.flow-detail p,.feature p{font-size:17px}
+.slide svg text[fill="#64748b"],.slide svg text[fill="#536984"],.slide svg text[fill="#6b83a6"]{fill:#17263b}
+@media(max-width:760px){.slide-0 .art-caption{font-size:12px}.slide-0 .hero-visual-note{font-size:12px}.slide-0 .author{font-size:12px}.slide-0 .hero-tags span{font-size:11px}.section-intro p,.hero-summary{font-size:16px}.chapter p,.context-narrative p,.problem-block p,.objective-block p,.metric-card p,.requirements-detail li,.flow-detail p,.feature p{font-size:14px}.figure-top,.diagram-tools,.mock-browser-bar,.demo-label,.source-ref,.source-meta,.mock-main th,.mock-main td p,.fine-print,.continuous-label{font-size:11px}}
+@media(max-width:760px){.metric-grid{grid-template-columns:1fr;gap:8px}.metric-card{min-width:0;min-height:82px;display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center;gap:2px 12px;padding:10px 14px}.metric-card>div{grid-column:2;grid-row:1;justify-content:flex-start;gap:8px;font-size:13px}.metric-card>strong{grid-column:1;grid-row:1/span 2;font-size:46px;letter-spacing:-2px;margin:0}.metric-card p{grid-column:2;grid-row:2;font-size:13px}}
