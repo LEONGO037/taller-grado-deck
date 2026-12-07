@@ -32,3 +32,8 @@
 .mock-sidebar .mock-brand-sub,.mock-sidebar>small{color:#b8c9e1}
 .slide svg text[fill="#64748b"],.slide svg text[fill="#6580a6"]{fill:#475569}
 @media(max-width:760px){.side-label,.keyboard-hint,.figure-top,.mock-browser-bar,.demo-label,.fine-print,.continuous-label{font-size:10px}}
+
+/* Fixed shader lives behind every presentation and recorrido section. */
+.app{position:relative;isolation:isolate;background:transparent}
+.shader-background{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 65% 48%,#dbeafe 0%,#edf2f8 66%)}
+@media(prefers-reduced-motion:reduce){.shader-background{background:#edf2f8}}
