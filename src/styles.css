@@ -42,7 +42,7 @@
 @media(prefers-reduced-motion:reduce){.shader-background{background:#edf2f8}}
 
 /* Sequence controls stay in the modal header while the diagram scrolls. */
-.dialog-sequence-actions{display:flex;align-items:center;gap:8px;margin-left:auto}
+.dialog-sequence-actions{display:flex;align-items:center;gap:8px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
 .dialog-sequence-actions span{font-size:12px;font-weight:700;color:#243247;white-space:nowrap}
 .dialog-header .dialog-sequence-actions button{padding:8px 11px;border:1px solid #a9bfdc;background:#e7eef9;color:#1e3a8a;white-space:nowrap}
 .dialog-header .dialog-sequence-actions button:hover{background:#d9e8fc}
