@@ -5,10 +5,10 @@ import {AnimationContext} from './graphics';
 export default function CatMascot({className=''}){
   const animated=useContext(AnimationContext);
   const clipId=useId().replace(/:/g,'');
-  return <svg className={`cat-mascot ${className}`} viewBox="0 0 128 100" role="img" aria-label="Gatito blanco con una mancha negra en el lado izquierdo de su cabeza y la cola en movimiento">
+  return <svg className={`cat-mascot ${className}`} viewBox="0 0 128 100" role="img" aria-label="Gatito blanco con una mancha negra en el lado izquierdo de su cabeza y la cola negra en movimiento">
     <defs><clipPath id={clipId}><path d="M20 46 21 15 36 27Q52 21 68 26L86 14 88 48Q88 77 55 79Q21 78 20 46Z"/></clipPath></defs>
-    <motion.path d="M80 78Q105 72 110 53Q114 38 103 35" fill="none" stroke="#f8fbff" strokeWidth="15" strokeLinecap="round" strokeLinejoin="round" animate={animated?{rotate:[-12,15,-12]}:{rotate:0}} transition={{duration:1.7,repeat:Infinity,ease:'easeInOut'}} style={{transformOrigin:'79px 77px'}}/>
-    <motion.path d="M80 78Q105 72 110 53Q114 38 103 35" fill="none" stroke="#9db6dd" strokeWidth="2" strokeLinecap="round" animate={animated?{rotate:[-12,15,-12]}:{rotate:0}} transition={{duration:1.7,repeat:Infinity,ease:'easeInOut'}} style={{transformOrigin:'79px 77px'}}/>
+    <motion.path d="M80 78Q105 72 110 53Q114 38 103 35" fill="none" stroke="#202938" strokeWidth="15" strokeLinecap="round" strokeLinejoin="round" animate={animated?{rotate:[-12,15,-12]}:{rotate:0}} transition={{duration:1.7,repeat:Infinity,ease:'easeInOut'}} style={{transformOrigin:'79px 77px'}}/>
+    <motion.path d="M80 78Q105 72 110 53Q114 38 103 35" fill="none" stroke="#111827" strokeWidth="2" strokeLinecap="round" animate={animated?{rotate:[-12,15,-12]}:{rotate:0}} transition={{duration:1.7,repeat:Infinity,ease:'easeInOut'}} style={{transformOrigin:'79px 77px'}}/>
     <ellipse cx="57" cy="82" rx="35" ry="15" fill="#f8fbff" stroke="#9db6dd" strokeWidth="2"/>
     <path d="M20 46 21 15 36 27Q52 21 68 26L86 14 88 48Q88 77 55 79Q21 78 20 46Z" fill="#fff" stroke="#9db6dd" strokeWidth="2.5" strokeLinejoin="round"/>
     <g clipPath={`url(#${clipId})`}><path d="M60 22Q73 19 86 9L96 52Q88 58 79 59Q70 55 64 57Q59 47 57 40Z" fill="#202938"/><path d="M82 13 91 5 96 32 88 43Z" fill="#202938"/></g>
