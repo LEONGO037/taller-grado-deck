@@ -68,3 +68,14 @@
 .slide svg text[fill="#64748b"],.slide svg text[fill="#536984"],.slide svg text[fill="#6b83a6"]{fill:#17263b}
 @media(max-width:760px){.slide-0 .art-caption{font-size:12px}.slide-0 .hero-visual-note{font-size:12px}.slide-0 .author{font-size:12px}.slide-0 .hero-tags span{font-size:11px}.section-intro p,.hero-summary{font-size:16px}.chapter p,.context-narrative p,.problem-block p,.objective-block p,.metric-card p,.requirements-detail li,.flow-detail p,.feature p{font-size:14px}.figure-top,.diagram-tools,.mock-browser-bar,.demo-label,.source-ref,.source-meta,.mock-main th,.mock-main td p,.fine-print,.continuous-label{font-size:11px}}
 @media(max-width:760px){.metric-grid{grid-template-columns:1fr;gap:8px}.metric-card{min-width:0;min-height:82px;display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center;gap:2px 12px;padding:10px 14px}.metric-card>div{grid-column:2;grid-row:1;justify-content:flex-start;gap:8px;font-size:13px}.metric-card>strong{grid-column:1;grid-row:1/span 2;font-size:46px;letter-spacing:-2px;margin:0}.metric-card p{grid-column:2;grid-row:2;font-size:13px}}
+
+/* Footer uses the same high-contrast typography as the presentation. */
+.bottom-bar{border-top-color:#aebed4}
+.bottom-bar .section-position{color:#0f172a;font-size:15px;font-weight:600}
+.bottom-bar .section-position strong{font-size:22px}
+.bottom-bar .keyboard-hint{color:#1e293b;font-size:13px;font-weight:600}
+.bottom-bar .bottom-actions button{color:#0f172a;font-size:14px}
+.bottom-bar .bottom-actions button:disabled{opacity:.65}
+.bottom-bar .section-dots button{background:#8ba6ca;width:8px;height:8px}
+.bottom-bar .section-dots button.active{background:#2563eb;width:28px}
+@media(max-width:760px){.bottom-bar .section-position{font-size:12px}.bottom-bar .section-position strong{font-size:19px}.bottom-bar .bottom-actions button{font-size:12px;padding:8px 10px}}
